@@ -1096,6 +1096,20 @@ p {
     transform: scale(1.05);
 }
 
+/* Full-width card that shows its whole image, uncropped */
+.component-card-wide {
+    grid-column: 1 / -1;
+}
+
+.component-card-wide .component-img {
+    display: block;
+    height: auto;
+}
+
+.component-card-wide:hover .component-img {
+    transform: none;
+}
+
 .component-content {
     padding: 2rem;
 }
@@ -1567,4 +1581,4 @@ select:focus {
         max-width: none;
         padding: 0;
     }
-} 
+} 

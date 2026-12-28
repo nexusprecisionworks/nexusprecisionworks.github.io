@@ -129,16 +129,16 @@ Then visit `http://localhost:8000` in your browser.
 ## 🎨 Design Features
 
 ### Color Scheme
-- **Red** (bands, buttons, links, icons): #b5121b
-- **Dark Red** (footer): #5a090e
-- **Red Tint** (contact strip): #fbe8e8
-- **Text**: #1c1718
-- **Light Grey** (alternate sections): #f5f4f4
-- **Muted Text**: #5a5254
+- **Primary Blue**: #3498db
+- **Dark Blue**: #2c3e50
+- **Accent Red**: #e74c3c
+- **Success Green**: #27ae60
+- **Light Gray**: #f8f9fa
+- **Text Gray**: #7f8c8d
 
 ### Typography
-- **Font Family**: Archivo (Google Fonts)
-- **Weights**: 400 to 700, wide width for headings
+- **Font Family**: Inter (Google Fonts)
+- **Weights**: 300, 400, 500, 600, 700
 
 ### Icons
 - **Font Awesome 6.0.0** for all icons

@@ -925,6 +925,20 @@ p {
     line-height: 1.7;
 }
 
+/* Contact page */
+.contact-info .value-card {
+    padding: 2.5rem 1.5rem;
+}
+
+.contact-info .value-card p {
+    font-size: 1.05rem;
+    overflow-wrap: anywhere;
+}
+
+.contact-info a {
+    color: var(--secondary-color);
+}
+
 /* Facilities Section */
 .facilities-section {
     padding: 100px 0;
@@ -1514,6 +1528,35 @@ p {
     
     .nav-logo h2 {
         font-size: 1.2rem;
+    }
+}
+
+/* Keep the six menu items on one line on tablets */
+@media (min-width: 769px) and (max-width: 1100px) {
+    .nav-container {
+        gap: 0.75rem;
+    }
+
+    .nav-logo {
+        gap: 0.5rem;
+    }
+
+    .nav-logo img {
+        height: 30px;
+    }
+
+    .nav-logo h2 {
+        font-size: 1.05rem;
+        white-space: nowrap;
+    }
+
+    .nav-menu {
+        gap: clamp(0.75rem, 1.6vw, 1.25rem);
+    }
+
+    .nav-link {
+        font-size: clamp(0.8rem, 1.45vw, 0.95rem);
+        white-space: nowrap;
     }
 }
 
